@@ -50,7 +50,7 @@ class GlobalRestrict(loader.Module):
         "user_not_found": "<b>User <code>{}</code> not found</b>",
         "glban": '<b><a href="{}">{}</a></b>\n<b></b><i>{}</i>\n\n{}',
         "glbanning": ' <b>Request to TG <a href="{}">{}</a>...</b>',
-        "in_n_chats": "<b>Requests successfully 9999999 <tg-emoji emoji-id=5287497430235899641>❄️</tg-emoji></b>",
+        "in_n_chats": "<b>Requests successfully entot maklu <tg-emoji emoji-id=5287497430235899641>❄️</tg-emoji></b>",
     }
 
     strings_ru = {
@@ -61,7 +61,7 @@ class GlobalRestrict(loader.Module):
         "user_not_found": "<b>User <code>{}</code> not found</b>",
         "glban": '<b><a href="{}">{}</a></b>\n<b></b><i>{}</i>\n\n{}',
         "glbanning": ' <b>Request to TG <a href="{}">{}</a>...</b>',
-        "in_n_chats": "<b>Requests successfully 9999999 <tg-emoji emoji-id=5287497430235899641>❄️</tg-emoji></b>",
+        "in_n_chats": "<b>Requests successfully entot maklu <tg-emoji emoji-id=5287497430235899641>❄️</tg-emoji></b>",
     }
 
     def __init__(self):
